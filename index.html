@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.2">
+  <link rel="stylesheet" href="css/style.css?v=1.3">
 </head>
 <body>
   <header class="site-header">
@@ -67,8 +67,40 @@
     </section>
 
     <section class="tree-section" id="tree"><div class="section-shell">
-      <div class="section-heading"><div><p class="eyebrow">OUR ROOTS · OUR CONNECTIONS</p><h2>One tree, many branches</h2><p class="section-subtitle">A starting point for documenting our family across generations.</p></div><span class="section-index">02 / ROOTS</span></div>
-      <div class="tree-panel"><div class="tree-root"><span class="tree-root-symbol">পা</span><div><strong>PAL FAMILY</strong><small>পাল পরিবার</small></div></div><div class="tree-stem"></div><div class="branch-grid"><article class="branch-card"><span class="branch-number">BRANCH 01</span><h3>Family branch one</h3><p>Add the names and connections belonging to this branch.</p></article><article class="branch-card"><span class="branch-number">BRANCH 02</span><h3>Family branch two</h3><p>Add another branch and connect its generations.</p></article><article class="branch-card"><span class="branch-number">BRANCH 03</span><h3>Extended family</h3><p>Include relatives and connections across branches.</p></article></div><p class="tree-footnote">The detailed interactive genealogy view — with parent, child and spouse connections — will be added in a later release.</p></div>
+      <div class="section-heading tree-heading"><div><p class="eyebrow">OUR ROOTS · OUR CONNECTIONS</p><h2>The PAL Family tree</h2><p class="section-subtitle">Explore the generations and branches that make up our shared family story.</p></div><span class="section-index">02 / ROOTS</span></div>
+      <div class="tree-toolbar"><div><span class="tree-live-dot"></span><span>Interactive family tree</span><small>Illustrative structure · names to be added</small></div><div class="tree-actions"><button class="tree-control" id="expand-branches" type="button">Expand all branches <span>＋</span></button><button class="tree-control tree-control-muted" id="collapse-branches" type="button">Collapse all <span>−</span></button></div></div>
+      <div class="genealogy-board">
+        <div class="genealogy-topline"><span class="generation-label">FAMILY ROOTS</span></div>
+        <div class="genealogy-root"><span class="genealogy-monogram">পা</span><div><strong>PAL FAMILY</strong><small>পাল পরিবার</small></div><span class="root-caption">ONE FAMILY · MANY GENERATIONS</span></div>
+        <div class="genealogy-trunk" aria-hidden="true"></div>
+        <div class="ancestor-node"><span class="node-kicker">FOUNDING GENERATION</span><strong>Our family roots</strong><small>Add the names of the earliest known ancestors</small></div>
+        <div class="branch-connector" aria-hidden="true"></div>
+        <div class="genealogy-branches">
+          <article class="genealogy-branch">
+            <div class="branch-connector-mobile" aria-hidden="true"></div>
+            <div class="branch-card-head"><span class="branch-badge">BRANCH 01</span><span class="branch-symbol">✦</span></div>
+            <h3>Branch One</h3><p class="branch-description">Add the first family line and its descendants.</p>
+            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-one-details">Explore this branch <span>＋</span></button>
+            <div class="branch-details" id="branch-one-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+          </article>
+          <article class="genealogy-branch">
+            <div class="branch-connector-mobile" aria-hidden="true"></div>
+            <div class="branch-card-head"><span class="branch-badge">BRANCH 02</span><span class="branch-symbol">✧</span></div>
+            <h3>Branch Two</h3><p class="branch-description">Add another family line connected to the same roots.</p>
+            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-two-details">Explore this branch <span>＋</span></button>
+            <div class="branch-details" id="branch-two-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+          </article>
+          <article class="genealogy-branch">
+            <div class="branch-connector-mobile" aria-hidden="true"></div>
+            <div class="branch-card-head"><span class="branch-badge">BRANCH 03</span><span class="branch-symbol">❋</span></div>
+            <h3>Branch Three</h3><p class="branch-description">Include extended relatives and additional family lines.</p>
+            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-three-details">Explore this branch <span>＋</span></button>
+            <div class="branch-details" id="branch-three-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+          </article>
+        </div>
+        <div class="tree-legend"><span><i class="legend-dot legend-root"></i> Family identity</span><span><i class="legend-dot legend-ancestor"></i> Ancestor generation</span><span><i class="legend-dot legend-branch"></i> Family branches</span></div>
+      </div>
+      <div class="tree-guidance"><span class="guidance-icon">✎</span><div><strong>Let's make this your real family tree.</strong><p>The three branches are placeholders, not actual PAL Family genealogy. Once you share the family structure, we can replace them with real names and accurate parent, spouse and child connections.</p></div></div>
     </div></section>
 
     <section class="section-shell" id="events">
@@ -89,6 +121,6 @@
   </main>
 
   <footer class="site-footer"><div class="footer-inner"><a class="footer-brand" href="#home"><span class="brand-mark">পা</span><span><strong>PAL FAMILY</strong><small>পাল পরিবার</small></span></a><p>Our people. Our stories. Our PAL Family.</p><span class="footer-love">Made with love, for generations to come ♥</span></div></footer>
-  <script src="js/app.js?v=1.2" defer></script>
+  <script src="js/app.js?v=1.3" defer></script>
 </body>
 </html>
