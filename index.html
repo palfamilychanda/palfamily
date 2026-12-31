@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.3">
+  <link rel="stylesheet" href="css/style.css?v=1.4">
 </head>
 <body>
   <header class="site-header">
@@ -67,40 +67,50 @@
     </section>
 
     <section class="tree-section" id="tree"><div class="section-shell">
-      <div class="section-heading tree-heading"><div><p class="eyebrow">OUR ROOTS · OUR CONNECTIONS</p><h2>The PAL Family tree</h2><p class="section-subtitle">Explore the generations and branches that make up our shared family story.</p></div><span class="section-index">02 / ROOTS</span></div>
-      <div class="tree-toolbar"><div><span class="tree-live-dot"></span><span>Interactive family tree</span><small>Illustrative structure · names to be added</small></div><div class="tree-actions"><button class="tree-control" id="expand-branches" type="button">Expand all branches <span>＋</span></button><button class="tree-control tree-control-muted" id="collapse-branches" type="button">Collapse all <span>−</span></button></div></div>
-      <div class="genealogy-board">
-        <div class="genealogy-topline"><span class="generation-label">FAMILY ROOTS</span></div>
+      <div class="section-heading tree-heading"><div><p class="eyebrow">OUR ROOTS · OUR CONNECTIONS</p><h2>The PAL Family tree</h2><p class="section-subtitle">Five brothers, five family lines, and the generations connected through them.</p></div><span class="section-index">02 / ROOTS</span></div>
+      <div class="tree-toolbar"><div><span class="tree-live-dot"></span><span>PAL Family genealogy</span><small>Based on the family details shared so far</small></div><div class="tree-actions"><button class="tree-control" id="expand-branches" type="button">Expand all branches <span>＋</span></button><button class="tree-control tree-control-muted" id="collapse-branches" type="button">Collapse all <span>−</span></button></div></div>
+      <div class="genealogy-board pal-genealogy">
+        <div class="genealogy-topline"><span class="generation-label">THE BROTHERS · GENERATION 1</span></div>
         <div class="genealogy-root"><span class="genealogy-monogram">পা</span><div><strong>PAL FAMILY</strong><small>পাল পরিবার</small></div><span class="root-caption">ONE FAMILY · MANY GENERATIONS</span></div>
-        <div class="genealogy-trunk" aria-hidden="true"></div>
-        <div class="ancestor-node"><span class="node-kicker">FOUNDING GENERATION</span><strong>Our family roots</strong><small>Add the names of the earliest known ancestors</small></div>
-        <div class="branch-connector" aria-hidden="true"></div>
-        <div class="genealogy-branches">
-          <article class="genealogy-branch">
-            <div class="branch-connector-mobile" aria-hidden="true"></div>
-            <div class="branch-card-head"><span class="branch-badge">BRANCH 01</span><span class="branch-symbol">✦</span></div>
-            <h3>Branch One</h3><p class="branch-description">Add the first family line and its descendants.</p>
-            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-one-details">Explore this branch <span>＋</span></button>
-            <div class="branch-details" id="branch-one-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+        <p class="tree-context-note">The five brothers are shown as one sibling generation. Their parents' names have not yet been added.</p>
+        <div class="pal-branches">
+          <article class="pal-branch">
+            <div class="pal-branch-top"><span class="branch-badge">BRANCH 01</span><span class="branch-symbol">✦</span></div>
+            <h3>Gostho Bihari Pal</h3><p class="branch-meta">Wife: deceased · name not provided</p>
+            <div class="branch-count">3 children · 2 sons and 1 daughter</div>
+            <details class="family-person"><summary><span><b>Suman Pal</b><small>Son · married to Mita Pal</small></span><i>＋</i></summary><div class="person-desc"><div class="person-spouse">Wife: Mita Pal</div><div class="descendants-label">CHILDREN</div><ul><li>Shuvajit Pal <small>Son</small></li><li>Shruti Pal <small>Daughter</small></li></ul></div></details>
+            <details class="family-person"><summary><span><b>Pankaj Pal</b><small>Son · married to Chandana Pal</small></span><i>＋</i></summary><div class="person-desc"><div class="person-spouse">Wife: Chandana Pal</div><div class="descendants-label">CHILDREN</div><ul><li>Payel Pal <small>Daughter</small></li><li>Tanishka Pal <small>Daughter</small></li><li>Priyanshu Pal <small>Son</small></li></ul></div></details>
+            <div class="family-person static-person"><span><b>Latika Pal</b><small>Daughter</small></span></div>
           </article>
-          <article class="genealogy-branch">
-            <div class="branch-connector-mobile" aria-hidden="true"></div>
-            <div class="branch-card-head"><span class="branch-badge">BRANCH 02</span><span class="branch-symbol">✧</span></div>
-            <h3>Branch Two</h3><p class="branch-description">Add another family line connected to the same roots.</p>
-            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-two-details">Explore this branch <span>＋</span></button>
-            <div class="branch-details" id="branch-two-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+          <article class="pal-branch">
+            <div class="pal-branch-top"><span class="branch-badge">BRANCH 02</span><span class="branch-symbol">✧</span></div>
+            <h3>Ajit Pal</h3><p class="branch-meta">Wife: Kanchan Pal</p><div class="branch-count">3 children · 1 son and 2 daughters</div>
+            <div class="family-person static-person"><span><b>Ashim Pal</b><small>Son</small></span></div>
+            <div class="family-person static-person"><span><b>Bithika Pal</b><small>Daughter</small></span></div>
+            <div class="family-person static-person"><span><b>Rinku Pal</b><small>Daughter</small></span></div>
           </article>
-          <article class="genealogy-branch">
-            <div class="branch-connector-mobile" aria-hidden="true"></div>
-            <div class="branch-card-head"><span class="branch-badge">BRANCH 03</span><span class="branch-symbol">❋</span></div>
-            <h3>Branch Three</h3><p class="branch-description">Include extended relatives and additional family lines.</p>
-            <button class="branch-toggle" type="button" aria-expanded="false" aria-controls="branch-three-details">Explore this branch <span>＋</span></button>
-            <div class="branch-details" id="branch-three-details" hidden><div class="generation-row"><span>GENERATION 2</span><strong>Add family members</strong><small>Children of the founding generation</small></div><div class="generation-row"><span>GENERATION 3</span><strong>Add next generation</strong><small>Grandchildren and their families</small></div><div class="generation-row"><span>GENERATION 4+</span><strong>Continue the story</strong><small>Further descendants and connections</small></div></div>
+          <article class="pal-branch">
+            <div class="pal-branch-top"><span class="branch-badge">BRANCH 03</span><span class="branch-symbol">❋</span></div>
+            <h3>Bimal Pal</h3><p class="branch-meta">Wife: Latika Pal</p><div class="branch-count">2 children · 1 son and 1 daughter</div>
+            <details class="family-person"><summary><span><b>Biplab Pal</b><small>Son · married to Jyotika Pal</small></span><i>＋</i></summary><div class="person-desc"><div class="person-spouse">Wife: Jyotika Pal</div><div class="descendants-label">CHILDREN</div><ul><li>Bivan Pal <small>Son</small></li></ul></div></details>
+            <div class="family-person static-person"><span><b>Swapna Pal</b><small>Daughter</small></span></div>
+          </article>
+          <article class="pal-branch">
+            <div class="pal-branch-top"><span class="branch-badge">BRANCH 04</span><span class="branch-symbol">✺</span></div>
+            <h3>Amal Pal</h3><p class="branch-meta">Wife: Nilima Pal</p><div class="branch-count">2 children · 2 sons</div>
+            <div class="family-person static-person"><span><b>Amit Pal</b><small>Son</small></span></div>
+            <details class="family-person"><summary><span><b>Samit Pal</b><small>Son · married to Sumana Pal</small></span><i>＋</i></summary><div class="person-desc"><div class="person-spouse">Wife: Sumana Pal</div><p class="no-children-note">No children listed yet.</p></div></details>
+          </article>
+          <article class="pal-branch">
+            <div class="pal-branch-top"><span class="branch-badge">BRANCH 05</span><span class="branch-symbol">✿</span></div>
+            <h3>Tapan Pal</h3><p class="branch-meta">Wife: Lila Pal</p><div class="branch-count">2 children · 1 son and 1 daughter</div>
+            <div class="family-person static-person"><span><b>Tanmoy Pal</b><small>Son</small></span></div>
+            <div class="family-person static-person"><span><b>Aparna Pal</b><small>Daughter</small></span></div>
           </article>
         </div>
-        <div class="tree-legend"><span><i class="legend-dot legend-root"></i> Family identity</span><span><i class="legend-dot legend-ancestor"></i> Ancestor generation</span><span><i class="legend-dot legend-branch"></i> Family branches</span></div>
+        <div class="tree-legend"><span><i class="legend-dot legend-root"></i> PAL Family</span><span><i class="legend-dot legend-ancestor"></i> Five brothers</span><span><i class="legend-dot legend-branch"></i> Descendants</span></div>
       </div>
-      <div class="tree-guidance"><span class="guidance-icon">✎</span><div><strong>Let's make this your real family tree.</strong><p>The three branches are placeholders, not actual PAL Family genealogy. Once you share the family structure, we can replace them with real names and accurate parent, spouse and child connections.</p></div></div>
+      <div class="tree-guidance"><span class="guidance-icon">✎</span><div><strong>Genealogy note</strong><p>This first family-tree draft follows the relationships supplied. The two people named Latika Pal are kept as separate individuals: Gostho Bihari Pal's daughter and Bimal Pal's wife. We have not inferred any missing parent, child or spouse relationships.</p></div></div>
     </div></section>
 
     <section class="section-shell" id="events">
@@ -121,6 +131,6 @@
   </main>
 
   <footer class="site-footer"><div class="footer-inner"><a class="footer-brand" href="#home"><span class="brand-mark">পা</span><span><strong>PAL FAMILY</strong><small>পাল পরিবার</small></span></a><p>Our people. Our stories. Our PAL Family.</p><span class="footer-love">Made with love, for generations to come ♥</span></div></footer>
-  <script src="js/app.js?v=1.3" defer></script>
+  <script src="js/app.js?v=1.4" defer></script>
 </body>
 </html>

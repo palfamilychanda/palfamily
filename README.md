@@ -1,20 +1,20 @@
-# PAL Family — v1.2
+# PAL Family — v1.4
 
-A static, responsive family portal for GitHub Pages. The first public prototype has no login and uses illustrative content only.
+A GitHub Pages family portal prototype for PAL Family (পাল পরিবার). This release replaces the placeholder genealogy with the family relationships provided for five brothers and their descendants.
 
-## Files
-- `index.html` — all page content (works without JavaScript)
-- `css/style.css` — responsive Bengali-inspired design
-- `js/app.js` — mobile navigation and active section highlighting
+## Files in this update
+- `index.html` — updated family tree and generation details
+- `css/style.css` — five-branch responsive tree styling
+- `js/app.js` — navigation and expand/collapse controls
 
-## Deploy on GitHub Pages
-1. Replace `index.html`, `css/style.css`, and `js/app.js` in the existing `palfamily` repository.
-2. Keep the folder structure unchanged.
-3. Commit to `main` and wait for GitHub Pages to publish.
-4. Hard-refresh the website (Ctrl+Shift+R) to bypass cached files.
+## Deploy
+Replace these three files in the existing `palfamily` repository, preserving their paths, then commit to `main`. GitHub Pages will redeploy automatically.
+
+## Genealogy notes
+- The parents of the five brothers have not been supplied and are not invented.
+- Gostho Bihari Pal's wife is marked deceased; her name was not supplied.
+- The two people named Latika Pal are kept as separate people: Gostho Bihari Pal's daughter and Bimal Pal's wife.
+- Samit Pal's spouse Sumana Pal is included; no children were listed.
 
 ## Privacy
-GitHub Pages sites are public. Do not publish private family details, phone numbers, home addresses, or personal photographs in this no-login version. Add authentication and database/storage security before sharing private content.
-
-## Note
-Family names, branch names, event dates and album descriptions in this preview are placeholders. Replace them only with accurate information approved for publication.
+GitHub Pages is publicly accessible. The names in this prototype will be visible to anyone who can access the URL. Do not publish this version if family members have not agreed to public display. Add access control before including private details or photographs.

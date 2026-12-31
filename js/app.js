@@ -1,4 +1,4 @@
-// PAL Family v1.3 — mobile navigation, active section highlighting and family-tree controls.
+// PAL Family v1.4 — responsive navigation and expandable genealogy details.
 (() => {
   const toggle = document.getElementById('menu-toggle');
   const nav = document.getElementById('main-nav');
@@ -9,7 +9,7 @@
       toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
       toggle.textContent = isOpen ? '×' : '☰';
     });
-    nav.addEventListener('click', (event) => {
+    nav.addEventListener('click', event => {
       if (event.target.closest('a')) {
         nav.classList.remove('open');
         toggle.setAttribute('aria-expanded', 'false');
@@ -20,24 +20,13 @@
     const links = [...nav.querySelectorAll('a')];
     const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
     if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
-        });
-      }, { rootMargin: '-25% 0px -65% 0px' });
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+      }), { rootMargin: '-25% 0px -65% 0px' });
       sections.forEach(section => observer.observe(section));
     }
   }
-
-  const branchButtons = [...document.querySelectorAll('.branch-toggle')];
-  const setBranch = (button, expanded) => {
-    const panel = document.getElementById(button.getAttribute('aria-controls'));
-    if (!panel) return;
-    button.setAttribute('aria-expanded', String(expanded));
-    panel.hidden = !expanded;
-    button.innerHTML = expanded ? 'Hide branch details <span>−</span>' : 'Explore this branch <span>＋</span>';
-  };
-  branchButtons.forEach(button => button.addEventListener('click', () => setBranch(button, button.getAttribute('aria-expanded') !== 'true')));
-  document.getElementById('expand-branches')?.addEventListener('click', () => branchButtons.forEach(button => setBranch(button, true)));
-  document.getElementById('collapse-branches')?.addEventListener('click', () => branchButtons.forEach(button => setBranch(button, false)));
+  const treeDetails = [...document.querySelectorAll('.pal-genealogy details')];
+  document.getElementById('expand-branches')?.addEventListener('click', () => treeDetails.forEach(item => item.open = true));
+  document.getElementById('collapse-branches')?.addEventListener('click', () => treeDetails.forEach(item => item.open = false));
 })();
